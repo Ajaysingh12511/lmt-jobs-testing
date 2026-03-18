@@ -1,0 +1,10 @@
+/* We are using index.css for global styles. Keep this empty or use for App specific overrides. */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
